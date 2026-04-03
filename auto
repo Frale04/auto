@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FRALE04 AUTO</title>
+<style>
+body {
+  font-family: Arial;
+  margin: 0;
+  background: #f5f5f5;
+}
+header {
+  background: black;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+.hero {
+  padding: 60px;
+  text-align: center;
+  background: #111;
+  color: white;
+}
+.products {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 20px;
+}
+.card {
+  background: white;
+  margin: 15px;
+  padding: 20px;
+  width: 250px;
+  border-radius: 10px;
+  text-align: center;
+}
+button {
+  background: orange;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+}
+footer {
+  background: black;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>FRALE04 AUTO</h1>
+<p>Accessori smart per la tua auto</p>
+</header>
+
+<div class="hero">
+<h2>Trasforma la tua auto</h2>
+<p>I migliori accessori al miglior prezzo</p>
+<button>Compra ora</button>
+</div>
+
+<div class="products">
+
+<div class="card">
+<h3>CarPlay Wireless</h3>
+<p>Niente più cavi</p>
+<button>Compra</button>
+</div>
+
+<div class="card">
+<h3>Caricatore USB Auto</h3>
+<p>Ricarica veloce</p>
+<button>Compra</button>
+</div>
+
+<div class="card">
+<h3>Profumatore Auto</h3>
+<p>Auto sempre fresca</p>
+<button>Compra</button>
+</div>
+
+</div>
+
+<footer>
+<p>© 2026 FRALE04 AUTO</p>
+</footer>
+
+</body>
+</html>
